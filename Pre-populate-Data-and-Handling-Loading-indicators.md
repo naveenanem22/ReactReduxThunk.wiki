@@ -1,2 +1,2 @@
-How to pre-populate the data required in a form? and How to handle Loading Indicators?
+# How to pre-populate the data required in a form? and How to handle Loading Indicators?
 Make the service calls inside the ComponentDidMount. Based on the ServiceCallStatus - request, success or failure - toggle the states of LoadingIndicators or Form components. Each Service call is different will have its own set of request, success and failure statuses in the store during the serivce call.
