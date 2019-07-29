@@ -40,3 +40,6 @@ To handle service calls based on some events, following is Industry-Standard:
 
 ### Color Codes:
 Hexadecimal color codes should be used across the application. Bootstrap colors will be used with their Hexadecimal representation to maintain consistency. Wherever the Bootstrap colors were used(already), will be gradually changed to Hexadecimal values.
+
+### Utility Functions should be scoped:
+All the utility functions have to be scoped to avoid global namespace pollution.
