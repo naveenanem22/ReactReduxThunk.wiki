@@ -29,10 +29,14 @@ Reducers: Receive the processed data from Actions, and update the Store.
 ServiceCallReducers: Updating flags of the Service call status. This helps in handling LoadingIndicator.
 Store's state is mapped to Component's props. Props will populate the data post the APICall's completion.
 
-### Making Service Call?
+### Making Service Call
 To handle service calls based on some events, following is Industry-Standard:
 1. Make a service in the ComponentDidMount or in an Event-handler
 2. Create a ActionType in ActionTypes.js
 3. Create an APICall method in Actions.js
 4. Dispatch Success, Failure etc Actions inside APICall methods
-5. Process the raw data received in the
+5. Process the raw data received in the Actions.js
+6. Then the processed data will be updated to Store from the Reducer
+
+### Color Codes:
+Hexadecimal color codes should be used across the application. Bootstrap colors will be used with their Hexadecimal representation to maintain consistency. Wherever the Bootstrap colors were used(already), will be gradually changed to Hexadecimal values.
